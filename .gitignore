@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+coverage/
+*.tsbuildinfo
+.vscode/
+.local/
+package-lock.json
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+staticfiles/
+.pytest_cache/
